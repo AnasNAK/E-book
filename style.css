@@ -1,0 +1,180 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f3f0;
+  color: #333;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fefcfa;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #2d5a5a;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #5a5a5a;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.lesson-box {
+  background: #e8f0e8;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.lesson-box h2 {
+  color: #4a6741;
+  margin: 0 0 10px 0;
+}
+
+.lesson-box h3 {
+  color: #444444;
+  margin: 0;
+}
+
+.unit-info {
+  text-align: center;
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.start-btn,
+.next-btn,
+.back-btn,
+.finish-btn {
+  background: #8b6f47;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin: 20px auto;
+}
+
+.start-btn:hover,
+.next-btn:hover,
+.finish-btn:hover {
+  background: #6d5435;
+}
+
+.back-btn {
+  background: #7a7a7a;
+}
+
+.back-btn:hover {
+  background: #5a5a5a;
+}
+
+.story-content {
+  background: #f9f6f1;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.audio-section {
+  margin: 20px 0;
+}
+
+.audio-section h3 {
+  color: #444444;
+  margin-bottom: 10px;
+}
+
+audio {
+  width: 100%;
+}
+
+.share-section {
+  background: #f0f5f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.share-section h4 {
+  color: #3d5a3d;
+  margin: 0 0 10px 0;
+}
+
+.share-section p {
+  color: #4a6b4a;
+  margin: 0;
+}
+
+.question {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.question h3 {
+  color: #444444;
+  margin-bottom: 15px;
+}
+
+.question label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+  color: #555555;
+}
+
+.question input[type="radio"] {
+  margin-right: 8px;
+}
+
+.check-btn {
+  background: #6b7c32;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  margin-left: 0;
+}
+
+.check-btn:hover {
+  background: #5a6b2a;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.buttons button {
+  margin: 0;
+}

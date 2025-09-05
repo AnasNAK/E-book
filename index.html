@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nessie Doesn't Like Tag - Interactive E-book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cover-page" class="page active">
+        <div class="container">
+            <h1>Student Book</h1>
+            <p class="subtitle">Mindful Kids</p>
+            <div class="lesson-box">
+                <h2>Lesson 2</h2>
+                <h3>Nessie Doesn't Like Tag</h3>
+            </div>
+            <p class="unit-info">Self-Awareness • Unit 1</p>
+            <button onclick="showPage('lesson-page')" class="start-btn">Start Reading</button>
+        </div>
+    </div>
+
+    <div id="lesson-page" class="page">
+        <div class="container">
+            <h2>Read Together</h2>
+            <div class="story-content">
+                <p>The girls agree to play hopscotch.</p>
+                <p class="dialogue">'I really like playing this game,' says Nessie.</p>
+            </div>
+            
+            <div class="audio-section">
+                <h3>Audio</h3>
+                <audio controls>
+                    <source src="Task_Audio.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <div class="share-section">
+                <h4>Share</h4>
+                <p>Tell your friend an example of something you like and something you don't like.</p>
+            </div>
+
+            <button onclick="showPage('quiz-page')" class="next-btn">Next: Quiz</button>
+        </div>
+    </div>
+
+    <div id="quiz-page" class="page">
+        <div class="container">
+            <h2>Comprehension</h2>
+            
+            <div class="question">
+                <h3>1. Why was Nessie upset?</h3>
+                <label><input type="radio" name="q1" value="a"> a) She was tired.</label>
+                <label><input type="radio" name="q1" value="b"> b) She had to go home.</label>
+                <label><input type="radio" name="q1" value="c"> c) She doesn't like playing tag.</label>
+                <button onclick="checkAnswer('q1', 'c')" class="check-btn">Check Answer</button>
+            </div>
+
+            <div class="question">
+                <h3>2. What did Nessie do to keep calm?</h3>
+                <label><input type="radio" name="q2" value="a"> a) She shouted.</label>
+                <label><input type="radio" name="q2" value="b"> b) She counted to ten.</label>
+                <label><input type="radio" name="q2" value="c"> c) She cried.</label>
+                <button onclick="checkAnswer('q2', 'b')" class="check-btn">Check Answer</button>
+            </div>
+
+            <div class="question">
+                <h3>3. What did her friends do?</h3>
+                <label><input type="radio" name="q3" value="a"> a) They thanked her.</label>
+                <label><input type="radio" name="q3" value="b"> b) They ignored her.</label>
+                <label><input type="radio" name="q3" value="c"> c) They yelled at her.</label>
+                <button onclick="checkAnswer('q3', 'a')" class="check-btn">Check Answer</button>
+            </div>
+
+            <div class="buttons">
+                <button onclick="showPage('lesson-page')" class="back-btn">Back</button>
+                <button onclick="showPage('cover-page')" class="finish-btn">Finish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
